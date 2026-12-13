@@ -34,6 +34,8 @@ def score(line):
         points += 4
     if line.count(",") >= 2:
         points += 2
+    if "my job" in line:
+        points += 3
     return points
 
 
